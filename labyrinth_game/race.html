@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Maze Racer Pro</title>
+    <link rel="stylesheet" href="game-styles.css">
+</head>
+<body>
+    <div id="startScreen" class="overlay">
+        <div class="glass-panel start-box">
+            <h1>NEON RACER</h1>
+            <p>Пройдите лабиринт максимально быстро!</p>
+            <button id="startButton">НАЧАТЬ ИГРУ</button>
+        </div>
+    </div>
+
+    <div class="ui-container">
+        <div class="glass-panel main-header">
+            <div class="dashboard">
+                <div class="stat-box">TIME: <span id="timer">0.0</span>s</div>
+                <div class="stat-box">SPEED: <span id="speed">0</span></div>
+            </div>
+        </div>
+        
+        <div class="glass-panel controls-hint">
+            <h3>УПРАВЛЕНИЕ</h3>
+            <p><b>↑ / ↓</b> Газ / Тормоз</p>
+            <p><b>← / →</b> Поворот руля</p>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <script src="car-logic.js"></script>
+</body>
+</html>
